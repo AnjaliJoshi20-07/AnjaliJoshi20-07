@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Anjali Joshi 👋
 
-<!--
-**AnjaliJoshi20-07/AnjaliJoshi20-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Aspiring Software Developer interested in
+web development and e-commerce solutions.
 
-Here are some ideas to get you started:
+## Technical Skills
+- HTML
+- CSS
+- JavaScript
+- Python
+- SQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects
+- AI Interview Coach
+- MediKiosk
+
+## Education
+
+## Certifications
+
+## Connect With Me
+- LinkedIn:
+- GitHub:
